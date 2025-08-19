@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let input = "The Quick Brown Fox";
+    let result = "";
+
+    for (let i = 0; i < input.length; i++) {
+        let char = input[i];
+        if (char === char.toUpperCase()) {
+            result += char.toLowerCase();
+        } else {
+            result += char.toUpperCase();
+        }
+    }
+
+    console.log(result);
+
+</script>
+</body>
+</html>
